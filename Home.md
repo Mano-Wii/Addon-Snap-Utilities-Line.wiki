@@ -4,7 +4,7 @@
 
 ## Usage and Workflow
 
-Once activated, a new Snap Utilities panel will be added to the viewport toolbar, so long as a mesh object is selected. The toolbar is shown in both Object Mode and Edit Mode under the Snap Utilities tab.  The basic workflow is to first select an object, Choose between tools: LINE MOVE or ROTATE, and perform the operation with the LMB, when satisfied, finalize the transaction with a double click of the RMB.  
+Once activated, a new Snap Utilities panel will be added to the viewport toolbar, so long as a mesh object is selected. The toolbar is shown in both Object Mode and Edit Mode under the Snap Utilities tab.  The basic workflow is to first select an object, select LINE tool, and perform the operation with the LMB, when satisfied, finalize the transaction with a double click of the RMB.  
 
 ## Using LINE tool
 
