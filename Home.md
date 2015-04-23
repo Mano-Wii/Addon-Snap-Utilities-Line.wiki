@@ -8,7 +8,7 @@ Once activated, a new Snap Utilities panel will be added to the viewport toolbar
 
 ## Using LINE tool
 
-![](https://lh3.googleusercontent.com/-_bWV8wsFkas/VThZ5EvVyGI/AAAAAAAABRM/e7cdKl0NCho/w384-h214/DrawLine2.gif)
+![](https://lh6.googleusercontent.com/-_bWV8wsFkas/VThZ5EvVyGI/AAAAAAAABRM/e7cdKl0NCho/w1185-h650/DrawLine2.gif)
 
 After selecting the first point with the "RMB" you can specify the length of the line just by typing a value and pressing "Enter". When approaching the cursor to a face, edge or vertex, the cursor is automatically snapped to the element - The cursor can also be snapped to center or perpendicular of an edge. The controllers "X", "Y", "Z" and "Shift" constrain the cursor movement around the highlighted element
 
