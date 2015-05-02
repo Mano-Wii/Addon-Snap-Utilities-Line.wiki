@@ -18,7 +18,7 @@ In version 3.9, was implemented the option "create faces":
 ![](https://lh5.googleusercontent.com/-QOBkQBpCqKQ/VUUXxb6VHGI/AAAAAAAABUk/rCv89aPcqGw/w575-h376-no/Snap%2BTools%2Bcap.png)
 
 ### WHEN A FACE IS CREATED...
-When it detected the design of a closed segment:
+When it detected the drawing of a closed segment:
 ![](https://lh4.googleusercontent.com/-1djfXX00t2E/VUUX_poXgLI/AAAAAAAABUk/2WZhMPqFfOo/w575-h159-no/L1.png)
 
 When the last vertex of the segment binds to an edge that connects another vertex of the segment:
