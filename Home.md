@@ -1,6 +1,6 @@
 # Overview
 
-![](https://lh3.googleusercontent.com/-7YmDeRn8pBA/VSwmzVNPLXI/AAAAAAAABQA/bfeLoArtewE/w346-h899/Overview.png)
+![](https://lh5.googleusercontent.com/-Hk5yopkXPbU/VUUbPL4IOSI/AAAAAAAABVo/RmlfVXGSSUI/w180-h279-no/Overview.png)
 
 ## Usage and Workflow
 
