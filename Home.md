@@ -12,6 +12,27 @@ Once activated, a new Snap Utilities panel will be added to the viewport toolbar
 
 After selecting the first point with the "RMB" you can specify the length of the line just by typing a value and pressing "Enter". When approaching the cursor to a face, edge or vertex, the cursor is automatically snapped to the element - The cursor can also be snapped to center or perpendicular of an edge. The controllers "X", "Y", "Z" and "Shift" constrain the cursor movement around the highlighted element
 
+### CREATING FACES
+
+In version 3.9, was implemented the option "create faces":
+![](https://lh5.googleusercontent.com/-QOBkQBpCqKQ/VUUXxb6VHGI/AAAAAAAABUk/rCv89aPcqGw/w575-h376-no/Snap%2BTools%2Bcap.png)
+
+### WHEN A FACE IS CREATED...
+When it detected the design of a closed segment:
+![](https://lh4.googleusercontent.com/-1djfXX00t2E/VUUX_poXgLI/AAAAAAAABUk/2WZhMPqFfOo/w575-h159-no/L1.png)
+
+When the last vertex of the segment binds to an edge that connects another vertex of the segment:
+![](https://lh3.googleusercontent.com/-LWL5OGHnPoE/VUUYDIJbBZI/AAAAAAAABUk/g2eAcYtaTbg/w575-h183-no/L2.png)
+
+When detected isolated edges loop:
+![](https://lh3.googleusercontent.com/-BqtN_3AurZ0/VUUYE8BuxpI/AAAAAAAABUk/Yf0OZNI_jF4/w575-h165-no/L3.png)
+
+When redesigned existing edges and the vertex of the last segment binds to an edge that connects another vertex of the segment:
+![](https://lh5.googleusercontent.com/--m_OLLdrarQ/VUUYGgT0oSI/AAAAAAAABUk/buXTpR7n4a4/w575-h181-no/L4.png)
+
+### Preview:
+![](https://lh6.googleusercontent.com/-U_sfgJMirYE/VUUYyyuPlII/AAAAAAAABVA/vHGNWpbNxjg/w952-h530-no/Retop.gif)
+
 ## Controllers
 
 **'X'** = Constraint the cursor movement on the axis X
