@@ -12,7 +12,14 @@ Once activated, a new Snap Utilities panel will be added to the viewport toolbar
 
 After selecting the first point with the "RMB" you can specify the length of the line just by typing a value and pressing "Enter". When approaching the cursor to a face, edge or vertex, the cursor is automatically snapped to the element - The cursor can also be snapped to center or perpendicular of an edge. The controllers "X", "Y", "Z" and "Shift" constrain the cursor movement around the highlighted element
 
-### CREATING FACES
+### Using constraint Shift
+
+The constrain ‘Shift’ is useful for making parallel lines.
+To see this constrain working, you need to have your cursor over an edge.
+
+![Shift](https://lh3.googleusercontent.com/-oxgSnOSRAsE/VTvVMSGXf_I/AAAAAAAABSE/4tjju_vBWHw/w1055-h549-no/ShiftSnap.gif)
+
+### Creating Faces
 
 In version 3.9, was implemented the option "create faces":
 ![](https://lh5.googleusercontent.com/-QOBkQBpCqKQ/VUUXxb6VHGI/AAAAAAAABUk/rCv89aPcqGw/w575-h376-no/Snap%2BTools%2Bcap.png)
