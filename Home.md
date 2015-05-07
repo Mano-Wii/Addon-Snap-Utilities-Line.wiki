@@ -22,6 +22,7 @@ To see this constrain working, you need to have your cursor over an edge.
 ### Creating Faces
 
 In version 3.9, was implemented the option "create faces". A face is defined by enclosed edges:
+
 ![](https://lh5.googleusercontent.com/-QOBkQBpCqKQ/VUUXxb6VHGI/AAAAAAAABUk/rCv89aPcqGw/w575-h376-no/Snap%2BTools%2Bcap.png)
 
 ### WHEN A FACE IS CREATED...
