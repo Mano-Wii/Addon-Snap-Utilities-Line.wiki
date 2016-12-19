@@ -39,7 +39,7 @@ When redesigned existing edges and the vertex of the last segment binds to an ed
 ![](https://lh5.googleusercontent.com/--m_OLLdrarQ/VUUYGgT0oSI/AAAAAAAABUk/buXTpR7n4a4/w575-h181-no/L4.png)
 
 ### Preview:
-![](https://lh6.googleusercontent.com/-U_sfgJMirYE/VUUYyyuPlII/AAAAAAAABVA/vHGNWpbNxjg/w952-h530-no/Retop.gif)
+![](https://lh3.googleusercontent.com/-U_sfgJMirYE/VUUYyyuPlII/AAAAAAAABVA/vHGNWpbNxjg/w530-h295-rw/Retop.gif)
 
 ## Controllers
 
