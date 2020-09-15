@@ -55,7 +55,7 @@ When redrawn existing edges and the vertex of the last segment binds to an edge 
 
 **'LeftMouse'** = starts the lines drawing
 
-**'RigthMouse'** = 1 click stops the lines drawing, 2 clicks completes the tool's execution
+**'RightMouse'** = 1 click stops the lines drawing, 2 clicks completes the tool's execution
 
 **'TAB'** = Snap limited only Faces
 
