@@ -4,18 +4,18 @@
 
 ## Usage and Workflow
 
-Once activated, a new Snap Utilities panel will be added to the viewport toolbar, so long as a mesh object is selected. The toolbar is shown in both Object Mode and Edit Mode under the Snap Utilities tab.  The basic workflow is to first select an object, select LINE tool, and perform the operation with the LMB, when satisfied, finalize the transaction with a double click of the RMB.  
+Once activated, a new Snap Utilities panel will be added to the viewport toolbar, so long as a mesh object is selected. The toolbar is shown in both Object Mode and Edit Mode under the Snap Utilities tab. The basic workflow is to first select an object, select LINE tool, and perform the operation with the LMB, when satisfied, finalize the transaction with a double click of the RMB.  
 
 ## Using LINE tool
 
 ![](https://lh3.googleusercontent.com/qnTwac0WD-Y-KkfNwLEG-91E2HY7X35jBofsK15ey1rkLA7SUUy2VYC27yCNK9nJfU01XEwKdAmfb6ukgqCNWppnH02yh8n6nIj2bQ0dS7VbVX32fN8aEVi6rKSuui8hdQzB9sfqnjbV_M_Lhms7NikxbK7JqlpLonXYi_fgPNmyg-j4rccymkkndWxNdsS4JdDcXoDoCbcUDhfcCFIYPRWx4wmrXDZpvYxG6spDzAhUn83kylQCSPJUI09pvouPFSDmUJ8Q4ooMfwYmwIb08dqsFugcoNckSImDDUQkqMYCodcSDb6ttwHIZkQwde_q2YdeR2qjC-L7QRcvf-DsqjbOEOkvT1mAuS89QN0BYOlud8N37vw-RWQ4f5oHpJ39SqYSv56oWHUHKvq29ghIOIiddiHncg-evpxdCm1amQwn4eCSnwlT1kCyMdN02vejd1ZXrvEQG21RgB3ZGX_rrMg0X5s2SfnWyWWsN15Zm_lPG45ZvxBrXkJvyZ6n8kg9pZm_xmca5UMghJopSD2Amy7XzlfHwwU3pvGKOsPvNQOiQ-EqN3LKs-H3vFCCbZZZ4x9QRln-VwtfxI5eca_Io49b3yIG53MaD63ikoAQpZShD5CKuum8n_wHkqAC-pRnKI7qmycHVamwO604FylWgvfXBV3KfCs=w603-h336-no)
 
-After selecting the first point with the "RMB" you can specify the length of the line just by typing a value and pressing "Enter". When approaching the cursor to a face, edge or vertex, the cursor is automatically snapped to the element - The cursor can also be snapped to center or perpendicular of an edge. The controllers "X", "Y", "Z" and "Shift" constrain the cursor movement around the highlighted element
+After selecting the first point with the "RMB" you can specify the length of the line just by typing a value and pressing "Enter". When approaching the cursor to a face, edge or vertex, the cursor is automatically snapped to the element - The cursor can also be snapped to center or perpendicular of an edge. The controllers "x", "y", "z" and "Shift" constrain the cursor movement around the highlighted element.
 
 ### Using constraint Shift
 
-The constrain ‘Shift’ is useful for making parallel lines.
-To see this constrain working, you need to have your cursor over an edge.
+The constraint key ‘Shift’ is useful for making parallel lines.
+To see this constraint working, you need to have your cursor over an edge.
 
 ![Shift](https://lh3.googleusercontent.com/PcmC3NVn5B0SqF9M7S_LJHPRtxVzzs_LGXdp6LnHXZopV2-Wh12dqYBig86jBB6V8azNVsKRSAleXiLeQffdcZbLj6iba5sh4GN2Dp4idzJ3lpmGUoEs4Og4wuRZgiktuKIYisfrYm7v61GFaw25Qni8sxjwaEUv8Rt7E0qTSNoQaujzD7reGH30wR1CEFpVORmG86VplmE82QdFyVZWL0jGz1OvMjl8-K_3DSI4VRnMGKMhQ_orCNlfz2Y6uE3Cz598ubqd1MTAfWDLNDEHNPWYd2PYCZNBsbNvPAwCubZlC0uOUOPYIx9lrKtPLwhYg2kfi_hHZM9FfqmX1PmtSxmrpXscNPRf-y_7KOJdUvfasNlKOAprXQeQsSC2qo8njnytDprwqLJSm76c395rUyRvhGhtS2kHfXcmoRTvFf0JAKgY-puoflTdW2wMUjmb-KZjo0Qo5321f6yLnbd8wWMHXHEKssHyB_C2o8gky1pPU3rIWFdH-ssQ8yQ1FCAJ2kIshBwWylsoqnwBTVobSrkAyl69EaZF8in0lC0Z4V4UKD8tsoTIV5J7hhDaRZDgfF1YqtLEpXHdc66zQX22_T1wRztblB9NeiMlZvfsdwnUDgidFQ6lSg-8ufkwgN6Rk_4AdPONBwl6eQZKhlAmPb5lVEYn1PE=w603-h336-no)
 
@@ -43,20 +43,20 @@ When redrawn existing edges and the vertex of the last segment binds to an edge 
 
 ## Controllers
 
-**'X'** = Constraint the cursor movement on the axis X
+**'x'** = Constrain the cursor movement along the x-axis
 
-**'Y'** = Constraint the cursor movement on the axis Y
+**'y'** = Constrain the cursor movement along the y-axis
 
-**'Z'** = Constraint the cursor movement on the axis Z
+**'z'** = Constrain the cursor movement along the z-axis 
 
-**'Shift'** = Constraint the cursor movement towards an edge
+**'Shift'** = Constrain the cursor movement towards an edge
 
 **'Enter'** = Confirms the numerical value written in the header for the line length
 
-**'LeftMouse'** = starts the lines drawing
+**'LeftMouse'** = Adds a point so you can draw a line
 
-**'RightMouse'** = 1 click stops the lines drawing, 2 clicks completes the tool's execution
+**'RightMouse'** = 1 click stops the line drawing tool. 2 clicks completes the line tool's execution
 
-**'TAB'** = Snap limited only Faces
+**'TAB'** = Snap limited to faces only
 
-**'ESC'** = cancel
+**'ESC'** = Cancel
